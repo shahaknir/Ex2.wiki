@@ -1,4 +1,3 @@
-Welcome to the Ex2 wiki!
-#Simple Home Page
+# Sample Home Page
 
-the algorithm represented to you get to the following grades:
+The algorithm represented to you get to the following grades:
